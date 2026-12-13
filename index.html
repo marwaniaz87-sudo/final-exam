@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Portfolio | Minimalist Web Developer</title>
+
+  <!-- Google Fonts: Cormorant Garamond (Editorial Serif) & Plus Jakarta Sans (Clean Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5 CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- External Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header & Responsive Navigation Menu (Task 1 & Task 3) -->
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-light py-3">
+      <div class="container">
+        <a class="navbar-brand brand-logo" href="#home">DUA NIAZ</a>
+        
+        <!-- Mobile Hamburger Button -->
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#portfolioNavbar" aria-controls="portfolioNavbar" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navigation Links -->
+        <div class="collapse navbar-collapse justify-content-end" id="portfolioNavbar">
+          <ul class="navbar-nav align-items-lg-center gap-lg-4">
+            <li class="nav-item"><a class="nav-link custom-nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link custom-nav-link" href="#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link custom-nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link custom-nav-link" href="#education">Education</a></li>
+            <li class="nav-item"><a class="nav-link custom-nav-link" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link custom-nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section (Inspired by the Reference Image Layout) -->
+    <section id="home" class="hero-section">
+      <div class="container">
+        <div class="hero-wrapper">
+          <div class="row align-items-center g-0">
+            <!-- Left Editorial Image -->
+            <div class="col-lg-6">
+              <div class="hero-image-box">
+                <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=900&q=80" alt="Minimalist Workspace Aesthetic" class="img-fluid hero-img" />
+              </div>
+            </div>
+
+            <!-- Right Typography & Interactive Buttons -->
+            <div class="col-lg-6">
+              <div class="hero-content text-lg-end text-start">
+                <p class="eyebrow-text">WEB DEVELOPMENT PORTFOLIO</p>
+                <h1 class="hero-title">Simplicity in<br />every detail.</h1>
+                <p class="hero-subtitle ms-lg-auto">
+                  Thoughtfully crafted responsive websites built with clean HTML5, CSS3, Bootstrap 5, and JavaScript.
+                </p>
+
+                <!-- Interactive JS Buttons (Task 4) -->
+                <div class="d-flex flex-wrap gap-3 justify-content-lg-end justify-content-start mt-4">
+                  <button id="welcomeBtn" class="btn btn-charcoal">WELCOME MESSAGE</button>
+                  <button id="themeToggleBtn" class="btn btn-outline-charcoal">SWITCH SECTION TONE</button>
+                </div>
+
+                <!-- Dynamic Welcome Alert Box -->
+                <div id="welcomeAlert" class="welcome-banner mt-4 d-none" role="alert">
+                  <span id="welcomeText"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section ("Curated Work" 3-Column Grid like "Our Collection") -->
+    <section id="projects" class="section-padding">
+      <div class="container">
+        <div class="section-header text-center mb-5">
+          <h2 class="section-title">Selected Projects</h2>
+          <p class="section-subtitle">Thoughtfully engineered web applications built during my 12-week course</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project Card 1 -->
+          <article class="project-card">
+            <div class="project-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="QR Parking Alert Web App" class="project-img" />
+            </div>
+            <div class="project-info">
+              <h3 class="project-name">QR Vehicle Alert System</h3>
+              <p class="project-desc">Full-stack scannable QR parking notification app with Node.js & JSON persistence.</p>
+              <a href="#contact" class="explore-link">Explore &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Project Card 2 -->
+          <article class="project-card">
+            <div class="project-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=800&q=80" alt="Editorial Magazine Layout" class="project-img" />
+            </div>
+            <div class="project-info">
+              <h3 class="project-name">Editorial Digital Magazine</h3>
+              <p class="project-desc">Responsive typography-driven publication layout built with CSS Grid & Flexbox.</p>
+              <a href="#contact" class="explore-link">Explore &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Project Card 3 -->
+          <article class="project-card">
+            <div class="project-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80" alt="Interactive Task Tracker" class="project-img" />
+            </div>
+            <div class="project-info">
+              <h3 class="project-name">Interactive DOM Task Manager</h3>
+              <p class="project-desc">Dynamic JavaScript productivity dashboard featuring real-time filtering & validation.</p>
+              <a href="#contact" class="explore-link">Explore &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section (Split Sand-Beige Container matching Reference Image) -->
+    <section id="about" class="about-section-wrapper">
+      <div class="container">
+        <div id="aboutContainer" class="about-split-box">
+          <div class="row g-0 align-items-center">
+            <div class="col-lg-6 p-4 p-md-5">
+              <h2 class="section-title mb-3">About Me</h2>
+              <p class="about-text mb-3">
+                I am a passionate front-end and aspiring full-stack web developer who believes that less is more. My goal is to create minimalist, accessible, and functional web experiences that bring clarity to everyday digital interactions.
+              </p>
+              <p class="about-text mb-4">
+                Throughout my 12-week Web Development course, I have mastered semantic HTML5, modern CSS layouts, Bootstrap 5 responsiveness, and interactive JavaScript DOM manipulation.
+              </p>
+              <a href="#education" class="explore-link text-uppercase">Learn More &rarr;</a>
+            </div>
+            <div class="col-lg-6">
+              <!-- Replace src with "images/profile.jpg" when using your own local photo -->
+              <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="Student Developer Portrait" class="about-img" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Skills Section (Bootstrap 5 Grid) -->
+    <section id="education" class="section-padding">
+      <div class="container">
+        <div class="row g-5">
+          <!-- Education Column -->
+          <div class="col-lg-6">
+            <h2 class="section-title mb-4">Education</h2>
+            <div class="edu-card mb-4">
+              <span class="edu-year">2026 &bull; 12-Week Intensive</span>
+              <h3 class="edu-degree">Full-Stack Web Development Certification</h3>
+              <p class="edu-school">Institute of Modern Computing &amp; Web Technologies</p>
+              <p class="edu-detail">Focused on HTML5, CSS3, Bootstrap 5, JavaScript ES6+, DOM APIs, and Git/GitHub workflows.</p>
+            </div>
+            <div class="edu-card">
+              <span class="edu-year">2024 &ndash; Present</span>
+              <h3 class="edu-degree">Bachelor of Science in Software Engineering</h3>
+              <p class="edu-school">Department of Computer Science</p>
+              <p class="edu-detail">Coursework in Data Structures, UML Modeling, Software Project Management, and Web Systems.</p>
+            </div>
+          </div>
+
+          <!-- Skills Column -->
+          <div id="skills" class="col-lg-6">
+            <h2 class="section-title mb-4">Technical Skills</h2>
+            <p class="section-subtitle mb-4">Core languages, frameworks, and tools in my workflow</p>
+
+            <div class="skill-item mb-3">
+              <div class="d-flex justify-content-between mb-1">
+                <span class="skill-label">HTML5 &amp; Semantic Markup</span>
+                <span class="skill-percent">95%</span>
+              </div>
+              <div class="progress custom-progress">
+                <div class="progress-bar" style="width: 95%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item mb-3">
+              <div class="d-flex justify-content-between mb-1">
+                <span class="skill-label">CSS3, Flexbox, Grid &amp; Media Queries</span>
+                <span class="skill-percent">90%</span>
+              </div>
+              <div class="progress custom-progress">
+                <div class="progress-bar" style="width: 90%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item mb-3">
+              <div class="d-flex justify-content-between mb-1">
+                <span class="skill-label">Bootstrap 5 Responsive Framework</span>
+                <span class="skill-percent">88%</span>
+              </div>
+              <div class="progress custom-progress">
+                <div class="progress-bar" style="width: 88%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item mb-3">
+              <div class="d-flex justify-content-between mb-1">
+                <span class="skill-label">JavaScript (ES6+, DOM &amp; Validation)</span>
+                <span class="skill-percent">85%</span>
+              </div>
+              <div class="progress custom-progress">
+                <div class="progress-bar" style="width: 85%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="d-flex justify-content-between mb-1">
+                <span class="skill-label">Git &amp; GitHub Version Control</span>
+                <span class="skill-percent">85%</span>
+              </div>
+              <div class="progress custom-progress">
+                <div class="progress-bar" style="width: 85%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section with JavaScript Validation (Task 1 & Task 4) -->
+    <section id="contact" class="contact-section section-padding">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-7">
+            <div class="text-center mb-5">
+              <h2 class="section-title">Get In Touch</h2>
+              <p class="section-subtitle">Have a project inquiry or internship opportunity? Send a message below.</p>
+            </div>
+
+            <form id="contactForm" class="contact-form-box" novalidate>
+              <div class="mb-3">
+                <label for="fullName" class="form-label">Full Name</label>
+                <input type="text" class="form-control custom-input" id="fullName" placeholder="e.g., Ayesha Khan" required />
+                <div class="error-msg" id="nameError"></div>
+              </div>
+
+              <div class="mb-3">
+                <label for="emailAddress" class="form-label">Email Address</label>
+                <input type="email" class="form-control custom-input" id="emailAddress" placeholder="e.g., ayesha@example.com" required />
+                <div class="error-msg" id="emailError"></div>
+              </div>
+
+              <div class="mb-3">
+                <label for="subjectLine" class="form-label">Subject</label>
+                <input type="text" class="form-control custom-input" id="subjectLine" placeholder="Project Collaboration / Feedback" required />
+                <div class="error-msg" id="subjectError"></div>
+              </div>
+
+              <div class="mb-4">
+                <label for="messageText" class="form-label">Message</label>
+                <textarea class="form-control custom-input" id="messageText" rows="4" placeholder="Write your message here (at least 10 characters)..." required></textarea>
+                <div class="error-msg" id="messageError"></div>
+              </div>
+
+              <button type="submit" class="btn btn-charcoal w-100 py-3">SEND MESSAGE</button>
+
+              <!-- Success Message Box (Shown without page refresh) -->
+              <div id="formSuccessMessage" class="success-banner mt-4 d-none" role="status"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimalist 4-Column Footer (Matching Reference Image Footer) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4 pb-4">
+        <div class="col-lg-4">
+          <h3 class="footer-brand">DUA NIAZ</h3>
+          <p class="footer-copy">&copy; 2026 Student Portfolio. All rights reserved.</p>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4 class="footer-heading">NAVIGATION</h4>
+          <ul class="list-unstyled footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#education">Education</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <h4 class="footer-heading">CONNECT</h4>
+          <ul class="list-unstyled footer-links">
+            <li><a href="https://github.com" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="#contact">Contact Form</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h4 class="footer-heading">COURSEWORK</h4>
+          <p class="footer-note">Built with HTML5, CSS3, Bootstrap 5 &amp; Vanilla JavaScript.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle (Required for mobile navbar toggler) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- External Custom JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>

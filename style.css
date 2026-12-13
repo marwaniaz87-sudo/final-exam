@@ -1,0 +1,453 @@
+/* =========================================================
+   CSS Variables & Minimalist Warm Sand / Charcoal Palette
+   ========================================================= */
+:root {
+  --bg-page: #fdfcfb;
+  --bg-sand: #ede5da;
+  --bg-sand-alt: #dfd3c3;
+  --bg-card: #f5f0ea;
+  --text-charcoal: #22201e;
+  --text-muted: #6c665f;
+  --border-subtle: #e2dad0;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-charcoal);
+  font-family: var(--font-sans);
+  line-height: 1.65;
+}
+
+/* =========================================================
+   Header & Navigation (Box Model & Hover Effects)
+   ========================================================= */
+.site-header {
+  background-color: rgba(253, 252, 251, 0.95);
+  border-bottom: 1px solid var(--border-subtle);
+  backdrop-filter: blur(6px);
+}
+
+.brand-logo {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--text-charcoal);
+}
+
+.custom-nav-link {
+  font-size: 0.88rem;
+  font-weight: 400;
+  color: var(--text-charcoal);
+  padding: 6px 2px;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.custom-nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 1px;
+  background-color: var(--text-charcoal);
+  transition: width 0.3s ease;
+}
+
+.custom-nav-link:hover {
+  color: var(--text-muted);
+}
+
+.custom-nav-link:hover::after {
+  width: 100%;
+}
+
+/* =========================================================
+   Hero Section
+   ========================================================= */
+.hero-section {
+  padding: 2rem 0 4rem;
+}
+
+.hero-wrapper {
+  background-color: var(--bg-sand);
+  border: 1px solid var(--border-subtle);
+  overflow: hidden;
+}
+
+.hero-img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-content {
+  padding: 3.5rem 3rem;
+}
+
+.eyebrow-text {
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
+}
+
+.hero-title {
+  font-family: var(--font-serif);
+  font-size: 3.75rem;
+  font-weight: 400;
+  line-height: 1.08;
+  color: var(--text-charcoal);
+  margin-bottom: 1.25rem;
+}
+
+.hero-subtitle {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  max-width: 390px;
+}
+
+/* Buttons & Hover Effects */
+.btn-charcoal {
+  background-color: var(--text-charcoal);
+  color: #ffffff;
+  border: 1px solid var(--text-charcoal);
+  border-radius: 0;
+  padding: 0.75rem 1.6rem;
+  font-size: 0.76rem;
+  letter-spacing: 0.14em;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-charcoal:hover {
+  background-color: #3d3935;
+  border-color: #3d3935;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.btn-outline-charcoal {
+  background-color: transparent;
+  color: var(--text-charcoal);
+  border: 1px solid var(--text-charcoal);
+  border-radius: 0;
+  padding: 0.75rem 1.4rem;
+  font-size: 0.76rem;
+  letter-spacing: 0.14em;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-charcoal:hover {
+  background-color: var(--text-charcoal);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.welcome-banner {
+  background-color: var(--bg-page);
+  border-left: 3px solid var(--text-charcoal);
+  padding: 0.85rem 1rem;
+  font-size: 0.88rem;
+  color: var(--text-charcoal);
+  text-align: left;
+}
+
+/* =========================================================
+   Sections & CSS Grid Projects Layout
+   ========================================================= */
+.section-padding {
+  padding: 4.5rem 0;
+}
+
+.section-title {
+  font-family: var(--font-serif);
+  font-size: 2.5rem;
+  font-weight: 400;
+  color: var(--text-charcoal);
+}
+
+.section-subtitle {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* CSS Grid for 3-Column Projects Showcase */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.project-card {
+  background-color: transparent;
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+}
+
+.project-img-wrapper {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+.project-img {
+  width: 100%;
+  height: 310px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.project-card:hover .project-img {
+  transform: scale(1.03);
+}
+
+.project-name {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.project-desc {
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+}
+
+.explore-link {
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--text-charcoal);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.25s ease;
+}
+
+.explore-link:hover {
+  border-bottom-color: var(--text-charcoal);
+}
+
+/* =========================================================
+   About Split Section (Matches Reference Image Bottom Card)
+   ========================================================= */
+.about-split-box {
+  background-color: var(--bg-sand);
+  border: 1px solid var(--border-subtle);
+  transition: background-color 0.4s ease;
+}
+
+/* Alternate background class toggled by JavaScript */
+.about-split-box.alt-tone {
+  background-color: var(--bg-sand-alt);
+}
+
+.about-text {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+
+.about-img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+}
+
+/* =========================================================
+   Education & Skills
+   ========================================================= */
+.edu-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  padding: 1.5rem;
+}
+
+.edu-year {
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.edu-degree {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0.35rem 0;
+}
+
+.edu-school {
+  font-size: 0.88rem;
+  font-weight: 500;
+  margin-bottom: 0.4rem;
+}
+
+.edu-detail {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 0;
+}
+
+.skill-label,
+.skill-percent {
+  font-size: 0.86rem;
+  font-weight: 500;
+}
+
+.custom-progress {
+  height: 6px;
+  background-color: var(--bg-sand);
+  border-radius: 0;
+}
+
+.custom-progress .progress-bar {
+  background-color: var(--text-charcoal);
+}
+
+/* =========================================================
+   Contact Form & Validation Feedback
+   ========================================================= */
+.contact-section {
+  background-color: var(--bg-card);
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.contact-form-box {
+  background-color: var(--bg-page);
+  border: 1px solid var(--border-subtle);
+  padding: 2.25rem;
+}
+
+.form-label {
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+.custom-input {
+  border-radius: 0;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-page);
+  padding: 0.7rem 0.9rem;
+  font-size: 0.9rem;
+}
+
+.custom-input:focus {
+  border-color: var(--text-charcoal);
+  box-shadow: none;
+}
+
+.error-msg {
+  color: #b42318;
+  font-size: 0.78rem;
+  margin-top: 0.3rem;
+  min-height: 1rem;
+}
+
+.success-banner {
+  background-color: var(--bg-sand);
+  border-left: 3px solid var(--text-charcoal);
+  padding: 1rem;
+  font-size: 0.88rem;
+  color: var(--text-charcoal);
+}
+
+/* =========================================================
+   Footer
+   ========================================================= */
+.site-footer {
+  padding: 3.5rem 0 2rem;
+  background-color: var(--bg-page);
+}
+
+.footer-brand {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  letter-spacing: 0.14em;
+  margin-bottom: 0.5rem;
+}
+
+.footer-copy,
+.footer-note {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.footer-heading {
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  font-weight: 600;
+  margin-bottom: 0.85rem;
+}
+
+.footer-links li {
+  margin-bottom: 0.4rem;
+}
+
+.footer-links a {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.footer-links a:hover {
+  color: var(--text-charcoal);
+}
+
+/* =========================================================
+   Responsive Media Queries (Task 3)
+   ========================================================= */
+@media (max-width: 991.98px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-title {
+    font-size: 2.9rem;
+  }
+
+  .hero-content {
+    padding: 2.5rem 2rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-title {
+    font-size: 2.35rem;
+  }
+
+  .hero-img,
+  .about-img {
+    height: 290px;
+  }
+
+  .contact-form-box {
+    padding: 1.5rem;
+  }
+}
